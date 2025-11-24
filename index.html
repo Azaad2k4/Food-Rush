@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FoodRush — Food Delivery</title>
+  <!-- Bootstrap CSS (no JS used) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel ="icon" type = "image" href="images/logo.png">
+</head>
+<body>
+  <!-- Simple navbar (no JavaScript) -->
+  
+<!-- Simple navbar with CSS-only hamburger (no JavaScript) -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm nav-fixed">
+  <div class="container nav-container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="images/logo.png" alt="FoodRush" class="navbar-brand-logo">
+      <span class="navbar-brand-text">FoodRush</span>
+    </a>
+
+    <!-- Hamburger toggle (visible on small screens only, works with pure CSS) -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <!-- Menu -->
+    <div class="nav-menu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="explore.html">Explore</a></li>
+        <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+        <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        <li class="nav-item"><a class="nav-link" href="signup.html">Sign up</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+  <!-- Hero -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-7">
+          <div class="hero-badge">
+            Fresh from your favourite restaurants · Fast delivery
+          </div>
+          <h1 class="hero-title">Tasty bites, delivered to your door in minutes.</h1>
+          <p class="hero-subtitle">
+            Craving something delicious? FoodRush brings your favourite dishes from top restaurants straight to your door — fast, fresh, and hassle-free. Discover new cuisines, track your order in real time, and enjoy seamless online payments. Great food is just a tap away!
+          </p>
+          <div class="hero-cta-group">
+            <a href="#popular" class="btn btn-warning fw-semibold">Order now</a>
+            <a href="signup.html" class="btn btn-outline-light">Create free account</a>
+          </div>
+          <div class="hero-metrics">
+            <div class="hero-metrics-item">
+              <span class="number">500+</span>
+              <span class="label">Restaurants</span>
+            </div>
+            <div class="hero-metrics-item">
+              <span class="number">20k+</span>
+              <span class="label">Happy customers</span>
+            </div>
+            <div class="hero-metrics-item">
+              <span class="number">30 min</span>
+              <span class="label">Average delivery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="popular" class="section-padding bg-light">
+  <div class="container">
+    <h2 class="section-title">Customer Favourites</h2>
+    <p class="section-subtitle">suggested</p>
+    <div class="row g-4 mt-1">
+      <div class="col-md-4 col-sm-6">
+        <div class="food-card">
+          <img src="images/biryani.jpg" alt="Biryani">
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <span class="food-card-title">Biryani</span>
+          </div>
+          <p class="mb-2">Authentic Hyderabadi Biryani.</p>
+          <span class="badge-soft">Free delivery</span>
+          <div class="d-flex justify-content-between align-items-center mt-2">
+              <div class="price fw-bold">₹249</div>
+              <button class="btn btn-sm btn-warning add-to-cart" type="button">Add to cart</button>
+            </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="food-card">
+          <img src="images/masala dosa.jpg" alt="masala dosa">
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <span class="food-card-title">Masala Dosa</span>
+          </div>
+          <p class="mb-2">Crispy Masala Dosa</p>
+          <span class="badge-soft">Trending</span>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <div class="price fw-bold">₹129</div>
+              <button class="btn btn-sm btn-warning add-to-cart" type="button">Add to cart</button>
+            </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="food-card">
+          <img src="images/noodles.webp" alt="Noodles">
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <span class="food-card-title">Street Style Noodles</span>
+          </div>
+          <p class="mb-2">Loaded with veggies and tossed in spicy schezwan sauce.</p>
+          <span class="badge-soft">Best seller</span>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <div class="price fw-bold">₹179</div>
+              <button class="btn btn-sm btn-warning add-to-cart" type="button">Add to cart</button>
+            </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="food-card">
+          <img src="images/parotta.avif" alt="Parotta">
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <span class="food-card-title">Parotta</span>
+          </div>
+          <p class="mb-2">Taste the tradition, savor the spice.</p>
+          <span class="badge-soft">New</span>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <div class="price fw-bold">₹120</div>
+              <button class="btn btn-sm btn-warning add-to-cart" type="button">Add to cart</button>
+            </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="food-card">
+          <img src="images/pastry.jpg" alt="Pastry">
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <span class="food-card-title">Pastry</span>
+          </div>
+          <p class="mb-2">"Life is short, eat the cake."</p>
+          <span class="badge-soft">Snack time</span>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <div class="price fw-bold">₹149</div>
+              <button class="btn btn-sm btn-warning add-to-cart" type="button">Add to cart</button>
+            </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="food-card">
+          <img src="images/pasta Alfredo.jpg" alt="Pasta alfredo">
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <span class="food-card-title">Pasta Alfredo</span>
+          </div>
+          <p class="mb-2">Saucy creamy cheesy pasta.</p>
+          <span class="badge-soft">Creamy</span>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <div class="price fw-bold">₹199</div>
+              <button class="btn btn-sm btn-warning add-to-cart" type="button">Add to cart</button>
+            </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="food-card">
+          <img src="images/red sauce pasta.jpg" alt="Red Pasta">
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <span class="food-card-title">Red Sauce Pasta</span>
+          </div>
+          <p class="mb-2">Spicy Tangy creamy pasta.</p>
+          <span class="badge-soft">Spicy</span>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <div class="price fw-bold">₹199</div>
+              <button class="btn btn-sm btn-warning add-to-cart" type="button">Add to cart</button>
+            </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="food-card">
+          <img src="images/p-1.jpg" alt="Chicken Burger">
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <span class="food-card-title">Loaded Chicken Burger</span>
+          </div>
+          <p class="mb-2">Stuffed with double Patties and extra sauces.</p>
+          <span class="badge-soft">Combo option</span>
+          <div class="d-flex justify-content-between align-items-center mt-2">
+              <div class="price fw-bold">₹169</div>
+              <button class="btn btn-sm btn-warning add-to-cart" type="button">Add to cart</button>
+            </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="food-card">
+          <img src="images/waffle.jpg" alt="waffle">
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <span class="food-card-title">Waffle</span>
+          </div>
+          <p class="mb-2">Crispy outside, fluffy inside.</p>
+          <span class="badge-soft">Chef's choice</span>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <div class="price fw-bold">₹149</div>
+              <button class="btn btn-sm btn-warning add-to-cart" type="button">Add to cart</button>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  
+  <!-- Reviews -->
+  <section id="reviews" class="section-padding bg-light">
+  <div class="container">
+    <h2 class="section-title">Happy Customers</h2>
+    <p class="section-subtitle">Feedback</p>
+    <div class="row g-4 mt-1">
+      <div class="col-md-4">
+        <div class="review-card">
+          <p>The butter chicken was unbelievably creamy and full of flavor — easily one of the best I’ve had in years!</p>
+          <div class="review-author">Kavya</div>
+          <div class="review-role">Student</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="review-card">
+          <p>I couldn’t get enough of the masala dosa. Crispy, light, and the chutneys were absolutely perfect.</p>
+          <div class="review-author">Siddu</div>
+          <div class="review-role">Student</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="review-card">
+          <p>The biryani was aromatic and loaded with spices. Every bite tasted like pure heaven!</p>
+          <div class="review-author">Rahul</div>
+          <div class="review-role">Student</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="review-card">
+          <p>The chole bhature was fresh and flavorful. The bhature were soft, golden, and not oily at all.</p>
+          <div class="review-author">Karan</div>
+          <div class="review-role">student</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="review-card">
+          <p>Loved the paneer tikka! Smoky, tender, and seasoned beautifully. Highly recommended.</p>
+          <div class="review-author">Harsha</div>
+          <div class="review-role">Student</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="review-card">
+          <p>Amazing dal makhani — rich, buttery, and slow-cooked to perfection. Comfort food at its finest.</p>
+          <div class="review-author">Bharath</div>
+          <div class="review-role">Student</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="review-card">
+          <p>The chicken momo platter was fantastic. Juicy filling and served with a spicy chutney that stole the show.</p>
+          <div class="review-author">Rohith</div>
+          <div class="review-role">Student</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="review-card">
+          <p>Enjoyed the veg thali — generous portions, great variety, and everything tasted authentic and homemade.</p>
+          <div class="review-author">Harshini</div>
+          <div class="review-role">Student</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="review-card">
+          <p>The gulab jamun was warm, soft, and soaked perfectly. The ideal way to end a meal!</p>
+          <div class="review-author">Rishitha</div>
+          <div class="review-role">Student</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer class="site-footer mt-4">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <div class="footer-brand">FoodRush</div>
+          <p class="mt-2 small">A beginner-friendly food delivery website made using HTML, CSS and Bootstrap.</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h6 class="fw-semibold mb-2">Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="#popular">Customer Favourites</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#restaurants">Restaurants</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h6 class="fw-semibold mb-2">Account</h6>
+          <ul class="list-unstyled">
+            <li><a href="login.html">Login</a></li>
+            <li><a href="signup.html">Sign up</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom text-center">
+        © 2025 FoodRush. A Codegnan Project.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
