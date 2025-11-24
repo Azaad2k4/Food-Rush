@@ -1,6 +1,4 @@
-/* cart.css - pure CSS for cart.html (no JS) */
 
-/* Ensure body top padding matches your navbar height (keep consistent with style.css) */
 body {
   padding-top: 72px;
   background: #f7f9fc;
@@ -8,7 +6,6 @@ body {
   color: #222;
 }
 
-/* Grid layout: left (items) + right (summary) */
 .cart-grid {
   display: grid;
   gap: 24px;
@@ -18,7 +15,6 @@ body {
   margin-bottom: 48px;
 }
 
-/* Stack on smaller screens */
 @media (max-width: 991.98px) {
   .cart-grid {
     grid-template-columns: 1fr;
@@ -26,7 +22,6 @@ body {
   }
 }
 
-/* Summary & delivery cards */
 .cart-summary {
   display: flex;
   flex-direction: column;
@@ -46,7 +41,6 @@ body {
   color: #111827;
 }
 
-/* Table tweaks */
 .table {
   background: transparent;
   margin-bottom: 0;
@@ -63,7 +57,6 @@ body {
   padding-bottom: 10px;
 }
 
-/* Cart item block */
 .cart-item {
   display:flex;
   gap:12px;
@@ -77,24 +70,20 @@ body {
   box-shadow: 0 6px 18px rgba(17,24,39,0.05);
 }
 
-/* Item title and meta */
 .item-title { font-weight: 600; font-size: 0.98rem; }
 .item-meta { font-size: 0.86rem; color: #6b7280; margin-top: 4px; }
 
-/* Quantity input look */
 .qty-input {
   width: 100%;
   max-width: 110px;
 }
 
-/* Prices and totals */
 .price, .total {
   font-weight: 700;
   color: #111827;
 }
 .text-muted-sm { color: #6b7280; font-size: 0.86rem; }
 
-/* Summary rows */
 .summary-row {
   display:flex;
   justify-content:space-between;
@@ -109,14 +98,12 @@ body {
   color: #111827;
 }
 
-/* Buttons */
 .btn-checkout {
   padding: 10px 14px;
   border-radius: 10px;
   font-weight: 700;
 }
 
-/* Small responsive tweaks */
 @media (max-width: 540px) {
   .cart-item img { width: 56px; height: 56px; }
   .qty-input { max-width: 80px; }

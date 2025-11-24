@@ -1,7 +1,5 @@
 
-/* Simple merged food delivery site - no JavaScript */
 
-/* Reset & basics */
 * {
   margin: 0;
   padding: 0;
@@ -13,12 +11,10 @@ body {
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   background-color: #f8f9fa;
   color: #212529;
-  /* space for fixed navbar */
   padding-top: 72px;
 }
 
 
-/* Navbar */
 .navbar-brand-logo {
   height: 32px;
   width: auto;
@@ -29,7 +25,6 @@ body {
   font-weight: 700;
   letter-spacing: 0.5px;
 }
-/* Fixed navbar */
 .nav-fixed {
   position: fixed;
   top: 0;
@@ -38,14 +33,12 @@ body {
   z-index: 1030;
 }
 
-/* Container layout for brand + hamburger + menu */
 .nav-container {
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
 
-/* Base menu layout (desktop) */
 .nav-menu {
   display: flex;
 }
@@ -56,7 +49,6 @@ body {
   align-items: center;
 }
 
-/* Hamburger toggle hidden by default (desktop) */
 .nav-toggle {
   display: none;
 }
@@ -65,7 +57,6 @@ body {
   display: none;
 }
 
-/* Responsive hamburger at ~994px width */
 @media (max-width: 994px) {
   .nav-container {
     flex-wrap: wrap;
@@ -88,7 +79,6 @@ body {
     background-color: #111827;
   }
 
-  /* Menu hidden by default on small screens */
   .nav-menu {
     width: 100%;
     display: none;
@@ -106,19 +96,17 @@ body {
     padding-left: 0;
   }
 
-  /* When checkbox is checked, show menu (pure CSS hamburger) */
   .nav-container .nav-toggle:checked ~ .nav-menu {
     display: block;
   }
 }
 
 
-/* Hero section (from site2 visual + site1 text) */
 .hero-section {
   min-height: 70vh;
   display: flex;
   align-items: center;
-  background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("assets/hero.jpg");
+  background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url("images/hero.jpg");
   background-size: cover;
   background-position: center;
   color: #fff;
@@ -180,7 +168,6 @@ body {
   opacity: 0.9;
 }
 
-/* Section helpers */
 .section-padding {
   padding-top: 64px;
   padding-bottom: 64px;
@@ -200,7 +187,6 @@ body {
   color: #6c757d;
 }
 
-/* Specials (from Tasty Bites "speciality") */
 .special-card img {
   width: 100%;
   border-radius: 16px;
@@ -227,7 +213,6 @@ body {
   color: #6c757d;
 }
 
-/* Popular foods (cards using site1 images) */
 .food-card img {
   width: 100%;
   height: 170px;
@@ -262,7 +247,6 @@ body {
   font-size: 0.75rem;
 }
 
-/* Restaurant strip (from site2 listing visual) */
 .restaurant-card {
   border-radius: 16px;
   overflow: hidden;
@@ -286,7 +270,6 @@ body {
   color: #6c757d;
 }
 
-/* Reviews (from site1) */
 .review-card {
   border-radius: 18px;
   padding: 18px;
@@ -305,7 +288,6 @@ body {
   color: #6c757d;
 }
 
-/* Footer */
 .site-footer {
   background-color: #111827;
   color: #e5e7eb;
@@ -336,7 +318,6 @@ body {
   color: #9ca3af;
 }
 
-/* Auth pages basic tweaks */
 .auth-wrapper {
   min-height: 100vh;
   display: flex;
@@ -365,7 +346,6 @@ body {
   }
 }
 
-/* Add to css/style.css near card styles */
 .card, .food-card, .restaurant-card, .special-card {
   transition: transform .15s ease, box-shadow .15s ease;
   will-change: transform, box-shadow;
